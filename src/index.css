@@ -1,0 +1,101 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: rgba(20, 61, 100, 0.578);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background: white;
+  padding: 30px;
+  width: 350px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+h3 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+input:focus {
+  border-color: #667eea;
+}
+
+button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  background: #667eea;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #5563c1;
+}
+
+p {
+  font-size: 13px;
+  margin: 5px 0;
+}
+
+.error {
+  color: red;
+}
+
+.link {
+  margin-top: 5px;
+  color: rgb(128, 0, 255);
+  cursor: pointer;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.choice-buttons button {
+  margin-bottom: 10px;
+}
+
+.divModalMessage {
+  position: fixed;
+  width: 300px;
+  top: 90%;
+  background: #333;
+  color: white;
+  padding: 15px 20px;
+  border-radius: 8px;
+  animation: fade 0.3s ease-in;
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
